@@ -6,7 +6,7 @@ O objetivo deste modelo é **preventivo e preditivo**, buscando mensurar os pote
 
 ---
 
-## 📊 Estrutura dos Modelos Prognósticos
+## Estrutura dos Modelos Prognósticos
 
 O script realiza o ajuste de uma curva polinomial de 2º grau (Regressão Quadrática) sobre a série histórica de consumo energético (2008–2023). Os dados reais de consumo e os parâmetros de intensidade de carbono utilizados para calibrar o modelo foram extraídos e adaptados da pesquisa de **Costa (2025)**.
 
@@ -17,7 +17,7 @@ A partir do encerramento dos dados históricos em 2023, o modelo projeta dois ca
 
 ---
 
-## 🛠️ Tecnologias e Bibliotecas Utilizadas
+## Tecnologias e Bibliotecas Utilizadas
 
 O modelo foi desenvolvido em **Python 3** utilizando as seguintes bibliotecas científicas:
 * [NumPy](https://numpy.org/) - Para manipulação de vetores e ajuste polinomial (`polyfit`).
@@ -25,7 +25,7 @@ O modelo foi desenvolvido em **Python 3** utilizando as seguintes bibliotecas ci
 
 ---
 
-## 🚀 Como Executar o Script
+## Como Executar o Script
 
 ### 1. Pré-requisitos
 Certifique-se de ter o Python e o gerenciador de pacotes `pip` instalados. Instale as dependências necessárias executando:
@@ -49,7 +49,7 @@ Clone o repositório e execute o script principal para gerar os outputs textuais
 python simulacao_prognostica.py
 ```
 
-## 🔬 Metodologia de Cálculo
+## Metodologia de Cálculo
 
 As emissões de carbono foram quantificadas convertendo a energia total consumida em Terawatts-hora ($TWh$) para Quilowatts-hora ($kWh$) e aplicando um fator de emissão fixo para matrizes baseadas em combustíveis fósseis:
 
@@ -58,7 +58,7 @@ $$\text{Emissões (tCO}_2) = \frac{\text{Consumo (TWh)} \times 10^9 \times \text
 - Fator de emissão adotado: $0,40 \text{ kg CO}_2/\text{kWh}$ (Conforme referenciado em Costa, 2025).
 - Fator de conversão de escala: Divisão por $10^3$ para expressar o resultado final em toneladas métricas.
 
-## 📌 Citação e Referências
+## Citação e Referências
 
 Para citar este repositório / modelo preditivo:
 
@@ -70,6 +70,6 @@ O modelo matemático e a curva de calibração foram construídos a partir dos d
 
 - COSTA, L. S. Inteligência artificial e sustentabilidade energética: impacto ambiental do consumo e compensação com energia solar. 2025. 39 f. Trabalho de Conclusão de Curso (Graduação em Engenharia de Energias Renováveis) – Centro de Tecnologia, Universidade Federal do Ceará, Fortaleza, 2025.
 
-## 📈 Gráfico de Projeção Gerado
+## Gráfico de Projeção Gerado
 
 ![Análise Prognóstica](./grafico_prognostico.png)
